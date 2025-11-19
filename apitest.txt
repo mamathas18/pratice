@@ -1,0 +1,4 @@
+welcome to api testing
+course duration 2 months
+you will learn about automation tools and testing
+
